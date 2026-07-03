@@ -1,0 +1,29 @@
+[
+  {
+    "Id": "38016767-e44c-489f-9b1e-5169d584bd7e",
+    "FullName": "Paracetamol",
+    "Notes": "Take after food",
+    "ExpiryDate": "2026-07-18T17:06:39.9760464+05:30",
+    "Quantity": 50,
+    "Price": 10.50,
+    "Brand": "GSK"
+  },
+  {
+    "Id": "a4f5a033-4f4e-47fa-9b5d-b6c9ace7557c",
+    "FullName": "Amoxicillin",
+    "Notes": "Antibiotic",
+    "ExpiryDate": "2026-09-01T17:06:39.9766368+05:30",
+    "Quantity": 5,
+    "Price": 45.00,
+    "Brand": "Pfizer"
+  },
+  {
+    "Id": "4a4392a8-6492-4379-afcf-955ab4c5187a",
+    "FullName": "Keytruda",
+    "Notes": "",
+    "ExpiryDate": "2026-07-31T00:00:00",
+    "Quantity": 10,
+    "Price": 30,
+    "Brand": "Merck"
+  }
+]
